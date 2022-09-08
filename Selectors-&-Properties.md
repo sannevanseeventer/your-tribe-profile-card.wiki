@@ -1,4 +1,5 @@
-Bij mijn visitekaartje maak ik gebruik van verschillende selectors en properties. Hieronder leg ik 2 selectors en 2 properties uit. 
+Bij mijn visitekaartje maak ik gebruik van verschillende selectors en properties. 
+Hieronder leg ik 2 selectors en 2 properties uit. 
 
 ## Selectors:
 **1. h1 {**

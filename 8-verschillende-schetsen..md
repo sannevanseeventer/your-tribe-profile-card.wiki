@@ -1,2 +1,6 @@
 
-![schets](https://user-images.githubusercontent.com/112857444/189341244-e671dcc3-249b-4f05-bd6e-67fe5b7f7625.jpg)
+![schetsen](https://user-images.githubusercontent.com/112857444/189342579-45ff35d2-64ad-48fa-a59d-00a72aad94c2.jpg)
+
+
+
+

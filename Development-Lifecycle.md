@@ -26,6 +26,12 @@ Schets 8: Naam in het groot in het midden van de pagina. <br>
 
 <br>
 
+![IMG_2376](https://user-images.githubusercontent.com/112857444/189344649-0bb1c040-e532-48d4-83fc-f8c28956ff1c.JPG)
+
+<strong>Visuele hierarchie:</strong><br>
+In mijn definitieve schets heb ik gebruik gemaakt van veel witruimte, om rust te creëren.  
+
+<br>
 
 ![Breakdownschets_visitekaartje](https://user-images.githubusercontent.com/112857444/189148248-b10285cc-d753-4cc7-8625-cb27babc51d2.JPG)
 

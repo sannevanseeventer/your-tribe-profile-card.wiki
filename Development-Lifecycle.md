@@ -14,6 +14,7 @@ Bij het ontwerpen ben ik begonnen met dingen op te schrijven over mijzelf. Wat w
 
 <br>
 <strong>Visuele hierarchie:</strong>
+<br>
 Schets 1: Naam groot bovenaan de pagina. <br>
 Schets 2: Witruimte en grootte van tekst. <br>
 Schets 3: Contrast in de knoppen. <br>
@@ -30,6 +31,7 @@ Schets 8: Naam in het groot in het midden van de pagina. <br>
 
 <br>
 <br>
+
 
 
 

@@ -5,6 +5,7 @@ Op de eerste lesdag hebben wij de tijd gekregen om de opdracht goed door te neme
 <h2>Ontwerpen</h2>
 Bij het ontwerpen ben ik begonnen met dingen op te schrijven over mijzelf. Wat wil ik vertellen op mijn visitekaartje. Vervolgens ben ik begonnen met schetsen van de eerste ideeën. Toen ik eenmaal een beeld had van het concept heb ik een breakdownschets gemaakt. Deze stap vond ik fijn om te doen, omdat er dan al een beetje duidelijk werd hoe het kaartje er precies uit komt te zien. Daarna werd ik uitgedaagd om 8 nieuwe schetsen te maken en meer gefocust te zijn op de visuele hiërarchie. Bij deze stap werd ik mij meer bewust van de kracht van witruimte en heb ik mijn ontwerp hier op aangepast. 
 <br>
+<br>
 
 ![schetsen](https://user-images.githubusercontent.com/112857444/189342579-45ff35d2-64ad-48fa-a59d-00a72aad94c2.jpg)
 
@@ -18,9 +19,13 @@ Bij het ontwerpen ben ik begonnen met dingen op te schrijven over mijzelf. Wat w
 **Schets 7:** Meer witruimte rondom de knoppen. <br>
 **Schets 8:** Naam in het groot in het midden van de pagina. <br>
 
+<br>
 
 
+![Breakdownschets_visitekaartje](https://user-images.githubusercontent.com/112857444/189148248-b10285cc-d753-4cc7-8625-cb27babc51d2.JPG)
 
+
+<br>
 
 
 
